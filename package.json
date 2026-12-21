@@ -27,10 +27,10 @@
     "@wxt-dev/module-svelte": "^2.0.5",
     "eslint": "^10.17.0",
     "happy-dom": "^21.0.4",
-    "svelte": "^5.60.2",
-    "svelte-check": "^4.8.0",
+    "svelte": "^5.61.1",
+    "svelte-check": "^4.8.1",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.75.0",
+    "typescript-eslint": "^8.76.0",
     "vitest": "^5.1.2",
     "wxt": "^0.21.5"
   },
